@@ -1,0 +1,90 @@
+MIT License
+
+Copyright (c) 2025 Proxmox Cluster Upgrade Manager
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Software
+
+This project uses the following third-party software:
+
+### Terraform
+- License: MPL 2.0
+- Copyright: HashiCorp, Inc.
+- https://github.com/hashicorp/terraform
+
+### Terragrunt
+- License: MIT
+- Copyright: Gruntwork, Inc.
+- https://github.com/gruntwork-io/terragrunt
+
+### Terraform Proxmox Provider
+- License: MPL 2.0
+- Copyright: Telmate
+- https://github.com/Telmate/terraform-provider-proxmox
+
+### jq
+- License: MIT
+- Copyright: Stephen Dolan
+- https://github.com/stedolan/jq
+
+---
+
+## Disclaimer
+
+This software is provided for automating Proxmox VE cluster upgrades. While
+efforts have been made to ensure safe operation, the authors and contributors
+are not responsible for:
+
+- Data loss or corruption
+- Service interruptions
+- Hardware or software failures
+- Any damages resulting from the use of this software
+
+**Always:**
+- Test in non-production environments first
+- Maintain up-to-date backups
+- Have a rollback plan
+- Monitor upgrades actively
+- Read and understand the documentation
+
+**Use at your own risk.**
+
+---
+
+## Proxmox VE
+
+Proxmox VE is a trademark of Proxmox Server Solutions GmbH.
+This project is not affiliated with or endorsed by Proxmox Server Solutions GmbH.
+
+For Proxmox VE licensing information, visit:
+https://www.proxmox.com/en/proxmox-ve
+
+---
+
+## Support
+
+This project is provided as-is without warranty or official support.
+Community contributions and improvements are welcome.
+
+For issues and questions, please refer to the project documentation and
+issue tracker.
+

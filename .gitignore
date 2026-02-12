@@ -1,0 +1,44 @@
+# Terraform and Terragrunt files
+**/.terraform/
+**/.terragrunt-cache/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform.lock.hcl
+
+# Environment files
+.env
+.env.local
+*.env
+
+# SSH keys
+*.pem
+*.key
+id_rsa*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Backup files
+*.backup
+*.bak
+
+# Temporary files
+*.tmp
+
+# State files from migration scripts
+proxmox-vm-migration-state-*.json
+
